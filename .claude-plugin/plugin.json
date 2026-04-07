@@ -1,0 +1,6 @@
+{
+  "name": "council",
+  "version": "1.0.0",
+  "description": "Multi-expert design council for structured debate and synthesis on any project",
+  "keywords": ["council", "debate", "expert-panel", "synthesis"]
+}

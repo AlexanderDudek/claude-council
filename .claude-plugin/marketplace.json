@@ -1,0 +1,5 @@
+{
+  "name": "claude-council-local",
+  "description": "Local marketplace for Claude Council plugin",
+  "plugins": [".."]
+}
